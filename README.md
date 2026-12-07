@@ -14,3 +14,9 @@ My implementation features:
 - RPM-based control pseudocode and supporting component calculations.
 
 **Project status:** Schematic and PCB layout design completed. The circuit has not yet been physically fabricated or tested.
+
+## Circuit Schematic
+
+The schematic was designed in KiCad and includes the ESP32, 12V-to-3.3V buck converter, and eight MOSFET-based LED driver channels.
+
+![ESP32 Automotive Shift-Light Circuit Schematic](schematic-preview.png)
