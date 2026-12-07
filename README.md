@@ -25,14 +25,6 @@ The schematic was designed in KiCad and includes the ESP32, 12V-to-3.3V buck con
 
 PCB layout developed in KiCad for the eight-channel shift-light controller.
 
-## Additional Documentation
-
-- [Technical Project Notebook](technical-notebook.pdf) — Original design notes, component research, calculations, and engineering decisions.
-- [RPM Control Pseudocode](F1%20Shift%20Light%20Pseudocode.pdf) — LED activation and shift-warning logic.
-- [Schematic PDF](AER_F1_Shift_Light_PCB_Schematic.pdf) — Full schematic for viewing without KiCad.
-
-![KiCad PCB Layout](pcb-preview.png)
-
 ## Engineering Design Decisions
 
 ### 1. Power Regulation
